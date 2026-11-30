@@ -6,6 +6,9 @@ import * as Device from 'expo-device';
 import * as Notifications from 'expo-notifications';
 import Constants from 'expo-constants';
 import { isMindboxPush } from 'mindbox-expo-plugin';
+import { getAppIconName, setAlternateAppIcon, type AlternateAppIcons } from 'expo-alternate-app-icons';
+
+const ALTERNATE_ICONS: AlternateAppIcons[] = ['Dark', 'Green'];
 
 // used with expo-notifications
 Notifications.setNotificationHandler({
@@ -83,6 +86,16 @@ export default function HomeScreen(): React.JSX.Element {
     pushUrl: null,
     pushPayload: null,
   })
+  const [appIcon, setAppIcon] = useState<string | null>(() => getAppIconName());
+
+  const changeAppIcon = useCallback(async (icon: AlternateAppIcons | null) => {
+    try {
+      await setAlternateAppIcon(icon);
+    } catch (error) {
+      console.log(error);
+    }
+    setAppIcon(getAppIconName());
+  }, []);
 
   const appInitializationCallback = useCallback(async () => {
     try {
@@ -186,6 +199,15 @@ export default function HomeScreen(): React.JSX.Element {
         <View style={styles.buttonSpacing} />
         <Button title="Send Sync" onPress={sendSync} />
       </View>
+      <View style={styles.buttonsContainer}>
+        <Text style={styles.text}>{`App icon: ${appIcon ?? 'Default'}`}</Text>
+        <View style={styles.iconButtons}>
+          <Button title="Default" onPress={() => changeAppIcon(null)} />
+          {ALTERNATE_ICONS.map(icon => (
+            <Button key={icon} title={icon} onPress={() => changeAppIcon(icon)} />
+          ))}
+        </View>
+      </View>
     </SafeAreaView>
   );
 }
@@ -205,6 +227,10 @@ const styles = StyleSheet.create({
   },
   buttonSpacing: {
     height: 10
+  },
+  iconButtons: {
+    flexDirection: 'row',
+    justifyContent: 'space-between'
   },
   text: {
     fontSize: 16,

@@ -67,6 +67,27 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
+      ],
+      [
+        "expo-alternate-app-icons",
+        [
+          {
+            "name": "Dark",
+            "ios": "./assets/alternate-icons/dark.png",
+            "android": {
+              "foregroundImage": "./assets/alternate-icons/dark-foreground.png",
+              "backgroundColor": "#1F2333"
+            }
+          },
+          {
+            "name": "Green",
+            "ios": "./assets/alternate-icons/green.png",
+            "android": {
+              "foregroundImage": "./assets/alternate-icons/green-foreground.png",
+              "backgroundColor": "#2E9E5B"
+            }
+          }
+        ]
       ]
     ]
   }

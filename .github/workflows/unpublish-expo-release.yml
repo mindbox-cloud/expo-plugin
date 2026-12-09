@@ -13,15 +13,18 @@ on:
         default: "mindbox-expo-plugin"
         type: string
 
+permissions:
+  contents: read
+
 jobs:
   unpublish:
     name: Unpublish from npm
     runs-on: ubuntu-latest
     steps:
     - name: Setup Node
-      uses: actions/setup-node@v4
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
       with:
-        node-version: "20"
+        node-version: 'lts/*'
         registry-url: https://registry.npmjs.org
 
     - name: npm unpublish

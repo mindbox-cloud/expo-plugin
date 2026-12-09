@@ -55,6 +55,19 @@ export const IOS_METHOD_REQUEST_PERMISSIONS: string = `
     }
   }
 `;
+export const iosLineTrackUniversalLink = (userActivity: string): string => `
+    Mindbox.shared.track(.universalLink(${userActivity}))
+`;
+
+export const IOS_METHOD_CONTINUE_USER_ACTIVITY: string = `
+  public override func application(
+    _ application: UIApplication,
+    continue userActivity: NSUserActivity,
+    restorationHandler: @escaping ([UIUserActivityRestoring]?) -> Void
+  ) -> Bool {${iosLineTrackUniversalLink("userActivity")}    return super.application(application, continue: userActivity, restorationHandler: restorationHandler)
+  }
+`;
+
 export const IOS_UN_USER_NOTIFICATION_CENTER_DELEGATE: string = "UNUserNotificationCenterDelegate";
 export const IOS_EXTENSION_NOTIFICATION_DELEGATE_SIGNATURE: string = "extension AppDelegate: NotificationDelegate";
 export const IOS_EXTENSION_NOTIFICATION_DELEGATE: string = `
@@ -79,6 +92,8 @@ export const POD_MINDBOX_LOGGER_LINE: string = "pod 'MindboxLogger'";
 export const POD_MINDBOX_COMMON_LINE: string = "pod 'MindboxCommon'";
 export const POD_MINDBOX_NOTIFICATIONS_LINE: string = "pod 'MindboxNotifications'";
 export const PODFILE_ANCHOR_PREPARE_RN: string = "prepare_react_native_project!";
+export const PODFILE_SOURCE_MINDBOX_SPECS_LINE: string = "source 'https://github.com/mindbox-cloud/Specs.git'";
+export const PODFILE_SOURCE_COCOAPODS_CDN_LINE: string = "source 'https://cdn.cocoapods.org/'";
 
 export const IOS_NSE_PRODUCT_BUNDLE_ID_SUFFIX: string = ".MindboxNotificationServiceExtension";
 export const IOS_NSE_PRODUCT_NAME: string = "MindboxNotificationServiceExtension";

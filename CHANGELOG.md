@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.6] - 2026-12-09
 
 ### Changes
 Bump mindbox plugin to version:1.0.6

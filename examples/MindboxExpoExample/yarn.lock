@@ -3117,17 +3117,17 @@ mimic-fn@^1.0.0:
   resolved "https://registry.yarnpkg.com/mimic-fn/-/mimic-fn-1.2.0.tgz#820c86a39334640e99516928bd03fca88057d022"
   integrity sha512-jf84uxzwiuiIVKiOLpfYk7N46TSy8ubTonmneY9vrpHNAnp0QBt2BxWV9dO3/j+BoVAb+a5G6YDPW3M5HOdMWQ==
 
-mindbox-expo-plugin@1.0.5:
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/mindbox-expo-plugin/-/mindbox-expo-plugin-1.0.5.tgz#915632af846a5a389f48e83132215fa594544e24"
-  integrity sha512-z0FSOq1rBw2XdY6g09m4miA3bF699Z/rURd+i0z0omX18SO6JXMU71jgsmXDYbhYE4x7p+NZLbH1mFbnZwSLaQ==
+mindbox-expo-plugin@1.0.6:
+  version "1.0.6"
+  resolved "https://registry.yarnpkg.com/mindbox-expo-plugin/-/mindbox-expo-plugin-1.0.6.tgz#0ba46b075fb38b3f6a1a50d636348ebec1b63041"
+  integrity sha512-fNaKoTG8+RxThZ8sQZWFheFeIjccFjg8X8LBe2sxDhp/5LSRz66IeiGvlDf/GqUrRe4FI0gcSphxz7BO2FE7Qg==
   dependencies:
     "@expo/config-plugins" "^54.0.1"
 
-mindbox-sdk@^2.16.0:
-  version "2.16.0"
-  resolved "https://registry.yarnpkg.com/mindbox-sdk/-/mindbox-sdk-2.16.0.tgz#b214ed2055d5429b069b84bc8fd318090dd2fe05"
-  integrity sha512-tpYgnzlakd5AvjNvQYUM4nvOA/rhZZqWhzOOTZVBWnCpU9U7EtNJw799dzTH9aTkhA03LqIbjTOJ5wsyNUsnlQ==
+mindbox-sdk@^2.17.0:
+  version "2.17.0"
+  resolved "https://registry.yarnpkg.com/mindbox-sdk/-/mindbox-sdk-2.17.0.tgz#6cc4812cd14cb406c071d35db6043b48fd071f6e"
+  integrity sha512-WUQqGJNtCE4A2rLBxiqFi4hgyXe0PdezgiJrNnIT5Me85gvgd0KkeoTPTJxC/NbVpJMdowgrgViAvoj9pNVuAA==
 
 minimatch@^10.2.2:
   version "10.2.5"
